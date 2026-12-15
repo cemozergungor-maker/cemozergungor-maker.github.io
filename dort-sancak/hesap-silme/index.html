@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Dört Sancak: Hesap ve veri silme / Account and data deletion</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1d1a16; --bg: #f7f3ea; --muted: #5b544a; --line: #d8cfbf; --accent: #8a2c1d; --box: #efe7d8; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ece6da; --bg: #17150f; --muted: #b3aa9a; --line: #3a352c; --accent: #e08a70; --box: #221f17; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.25rem; margin: 32px 0 8px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  h3 { font-size: 1.05rem; margin: 20px 0 6px; }
+  p, li { overflow-wrap: anywhere; }
+  .muted { color: var(--muted); font-size: .95rem; }
+  .lang { display: flex; gap: 12px; margin: 8px 0 24px; }
+  .lang a, a { color: var(--accent); }
+  .box { background: var(--box); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); padding: 8px 6px; }
+  ol li, ul li { margin: 4px 0; }
+  hr { border: 0; border-top: 2px solid var(--line); margin: 48px 0; }
+  code { font-size: .95em; }
+</style>
+</head>
+<body>
+<main>
+
+<section id="tr" lang="tr">
+<h1>Dört Sancak: Hesap ve veri silme</h1>
+<p class="muted">Geliştirici: CFS Robotics · Son güncelleme: 2026-12-15</p>
+<nav class="lang"><a href="#tr">Türkçe</a><a href="#en">English</a><a href="../gizlilik/">Gizlilik politikası</a></nav>
+
+<p>Dört Sancak, ilk çevrimiçi işlemde telefonun için otomatik olarak anonim bir hesap açar. Bu hesapta ad, e-posta ya da şifre yoktur. Hesabını ve sunucudaki verilerini aşağıdaki iki yoldan biriyle sildirebilirsin.</p>
+
+<h2>1. Uygulamanın içinden (önerilen)</h2>
+<ol>
+  <li>Dört Sancak'ı aç, ana menüde <strong>Ayarlar</strong>'a dokun.</li>
+  <li><strong>Verilerimi sil</strong>'e dokun. Neyin silineceği yazar.</li>
+  <li><strong>Devam</strong>'a, ardından <strong>Evet, kalıcı olarak sil</strong>'e dokun.</li>
+  <li>"Verilerin silindi" yazısını gördüğünde hesabın sunucudan, ilerlemen telefondan silinmiştir. Oyun baştan açılır.</li>
+</ol>
+<p class="box">Silme internet bağlantısı ister ve canlı bir maç sürerken yapılamaz. Bir hata olursa hiçbir şey silinmez; ekranda sebebi yazar, sonra tekrar deneyebilirsin.</p>
+
+<h2>2. Uygulamaya erişimin yoksa (e-posta ile)</h2>
+<p>Uygulamayı kaldırdıysan ya da telefonun yanında değilse, <strong>cemozergungor@gmail.com</strong> adresine "Dört Sancak hesap silme" konulu bir e-posta gönder. E-postaya şunları ekle:</p>
+<ul>
+  <li><strong>Kayıt yedeği kodun</strong> (12 karakter). Oyunda <em>Ayarlar &gt; Kayıt yedeği</em> ekranında görünür. Bir yere not ettiysen onu yaz.</li>
+  <li>Varsa oyundaki <strong>takma adın</strong>.</li>
+</ul>
+<p>Talebini aldıktan sonra en geç <strong>30 gün</strong> içinde hesabını siler ve sana e-postayla bildiririz.</p>
+<p class="box">Hesap anonim olduğu için sahibini yalnızca kayıt yedeği kodu kanıtlar. Takma adlar diğer oyunculara göründüğü için yalnız takma adla gelen bir talebi, hesabın sana ait olduğundan emin olamadığımızda yerine getiremeyebiliriz. Kodun yoksa ve uygulama hâlâ telefonundaysa en güvenli yol uygulama içi silmedir. Bu e-posta yalnızca talebini yürütmek için kullanılır ve iş bitince silinir.</p>
+
+<h2>3. Neler silinir, neler saklanır</h2>
+<table>
+  <thead><tr><th>Veri</th><th>Ne olur</th><th>Ne zaman</th></tr></thead>
+  <tbody>
+    <tr><td>Hesap kimliği, takma ad, sıralama puanı, maç raporları, hayalet rakip verisi, Diyar Savaşı sayacı, oda üyelikleri</td><td>Silinir</td><td>Uygulama içinde hemen; e-postayla en geç 30 gün</td></tr>
+    <tr><td>Sunucudaki kayıt yedeği (ilerleme, ayarlar) ve kurtarma kodu</td><td>Silinir</td><td>Aynı</td></tr>
+    <tr><td>Jeton bakiyesi ve jeton hareketleri</td><td>Silinir. Kalan jetonlar geri verilmez, başka hesaba aktarılmaz.</td><td>Aynı</td></tr>
+    <tr><td>Telefondaki ilerleme (Akçe, Nişan, unvanlar, sancağın, sefer yıldızları), olay günlüğü, ayarlar</td><td>Uygulama içi silmede telefondan da silinir. Uygulamayı kaldırmak da bunları siler.</td><td>Hemen</td></tr>
+    <tr><td>Satın alma kayıtları (eklenen jeton sayısı, tarih, Google Play satın alma kodu)</td><td><strong>Saklanır</strong>, ama hesabınla bağı koparılarak (kimliksiz). Sebep: yasal muhasebe yükümlülüğü, iade ve çift kredi ihtilafları. Google Play kendi sipariş kaydını ayrıca tutar.</td><td>10 yıl</td></tr>
+    <tr><td>Çökme raporları (Firebase Crashlytics)</td><td>Hesabına bağlı değildir; kendiliğinden silinir.</td><td>Yaklaşık 90 gün</td></tr>
+    <tr><td>Reklam kimliği ve reklam verileri (Google AdMob)</td><td>Google'da tutulur. Android ayarlarından reklam kimliğini sıfırlayabilir ya da silebilirsin; reklam onayını oyunda <em>Ayarlar &gt; Gizlilik seçenekleri</em> ile değiştirebilirsin (bu düğme yalnızca onayın gerektiği ülkelerde görünür).</td><td>Google'ın politikasına göre</td></tr>
+  </tbody>
+</table>
+<p>Silmeden sonra oyunu yeniden açarsan yeni ve boş bir anonim hesap oluşur; eski hesap geri getirilemez.</p>
+
+<hr>
+</section>
+
+<section id="en" lang="en">
+<h1>Dört Sancak (Four Banners): Account and data deletion</h1>
+<p class="muted">Developer: CFS Robotics · Last updated: 2026-12-15</p>
+<nav class="lang"><a href="#tr">Türkçe</a><a href="#en">English</a><a href="../gizlilik/#en">Privacy policy</a></nav>
+
+<p>Dört Sancak opens an anonymous account for your phone automatically the first time it goes online. The account has no name, email or password. You can have your account and its server data deleted in either of the two ways below.</p>
+
+<h2>1. Inside the app (recommended)</h2>
+<ol>
+  <li>Open Dört Sancak and tap <strong>Settings</strong> on the main menu.</li>
+  <li>Tap <strong>Delete my data</strong>. It lists what will be deleted.</li>
+  <li>Tap the first red button to go on, then <strong>Yes, delete for good</strong>.</li>
+  <li>When you see "Your data was deleted", your account is gone from the server and your progress from the phone. The game starts over.</li>
+</ol>
+<p class="box">Deleting needs an internet connection and cannot be done during a live match. If anything fails, nothing is deleted; the screen says why, and you can try again.</p>
+
+<h2>2. If you cannot open the app (by email)</h2>
+<p>If you uninstalled the app or do not have the phone, send an email with the subject "Dört Sancak account deletion" to <strong>cemozergungor@gmail.com</strong>. Include:</p>
+<ul>
+  <li>Your <strong>backup code</strong> (12 characters). It is shown in the game under <em>Settings &gt; Progress backup</em>. If you wrote it down, send that.</li>
+  <li>Your in-game <strong>nickname</strong>, if you have one.</li>
+</ul>
+<p>We delete your account within <strong>30 days</strong> of receiving your request and confirm by email.</p>
+<p class="box">Because the account is anonymous, only the backup code proves it is yours. Nicknames are visible to other players, so we may be unable to act on a request that comes with a nickname alone when we cannot be sure the account is yours. If you have no code and the app is still on your phone, deleting in the app is the safest way. Your email is used only to handle the request and is deleted once it is done.</p>
+
+<h2>3. What is deleted and what is kept</h2>
+<table>
+  <thead><tr><th>Data</th><th>What happens</th><th>When</th></tr></thead>
+  <tbody>
+    <tr><td>Account ID, nickname, rating, match reports, ghost rival data, Realm War count, room memberships</td><td>Deleted</td><td>At once in the app; by email within 30 days</td></tr>
+    <tr><td>Server progress backup (progress, settings) and recovery code</td><td>Deleted</td><td>Same</td></tr>
+    <tr><td>Token balance and token history</td><td>Deleted. Remaining tokens are not refunded or moved to another account.</td><td>Same</td></tr>
+    <tr><td>Progress on the phone (Akçe, Renown, titles, your banner, campaign stars), event log, settings</td><td>Deleted from the phone too when you delete in the app. Uninstalling also removes them.</td><td>At once</td></tr>
+    <tr><td>Purchase records (number of tokens added, date, Google Play purchase token)</td><td><strong>Kept</strong>, but cut off from your account (no user ID). Reason: legal bookkeeping duties, refund and double-credit disputes. Google Play keeps its own order record as well.</td><td>10 years</td></tr>
+    <tr><td>Crash reports (Firebase Crashlytics)</td><td>Not linked to your account; deleted automatically.</td><td>About 90 days</td></tr>
+    <tr><td>Advertising ID and ad data (Google AdMob)</td><td>Held by Google. You can reset or delete your advertising ID in Android settings, and change your ad consent in the game under <em>Settings &gt; Privacy options</em> (the button appears only in countries where consent is required).</td><td>Under Google's policy</td></tr>
+  </tbody>
+</table>
+<p>If you open the game again after deleting, a new, empty anonymous account is created; the old account cannot be brought back.</p>
+</section>
+
+</main>
+</body>
+</html>

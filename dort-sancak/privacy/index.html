@@ -1,116 +1,148 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dört Sancak – Privacy Policy / Gizlilik Politikası</title>
+<meta name="referrer" content="no-referrer">
+<title>Dört Sancak: Gizlilik politikası / Privacy policy</title>
 <style>
-  :root { --ink: #264653; --bg: #fff8ec; --accent: #e76f51; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
-  h1 { color: var(--accent); margin-bottom: 0; }
-  h2 { margin-top: 2em; }
-  .updated { opacity: .7; margin-top: 4px; }
+  :root { color-scheme: light dark; --ink: #1d1a16; --bg: #f7f3ea; --muted: #5b544a; --line: #d8cfbf; --accent: #8a2c1d; --box: #efe7d8; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ece6da; --bg: #17150f; --muted: #b3aa9a; --line: #3a352c; --accent: #e08a70; --box: #221f17; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.25rem; margin: 32px 0 8px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  p, li, td { overflow-wrap: anywhere; }
+  .muted { color: var(--muted); font-size: .95rem; }
+  .lang { display: flex; gap: 12px; margin: 8px 0 24px; flex-wrap: wrap; }
   a { color: var(--accent); }
-  hr { border: 0; border-top: 1px solid #e3d5bd; margin: 48px 0; }
+  .box { background: var(--box); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); padding: 8px 6px; }
+  li { margin: 4px 0; }
+  hr { border: 0; border-top: 2px solid var(--line); margin: 48px 0; }
 </style>
 </head>
 <body>
 <main>
-<h1>Dört Sancak – Privacy Policy</h1>
-<p class="updated">Last updated: December 14, 2026</p>
 
-<p>This policy explains how the mobile game <strong>Dört Sancak</strong> ("the game"), published by
-CFS Robotics, handles information. In short: we do not run any servers and do not collect personal data
-ourselves. The game shows optional rewarded ads through Google AdMob, and Google collects some device data
-to serve them.</p>
+<section id="tr" lang="tr">
+<h1>Dört Sancak: Gizlilik politikası</h1>
+<p class="muted">Geliştirici: CFS Robotics · İletişim: cemozergungor@gmail.com · Yürürlük: 2026-12-15</p>
+<nav class="lang"><a href="#tr">Türkçe</a><a href="#en">English</a><a href="../hesap-silme/">Hesap ve veri silme</a></nav>
 
-<h2>No account</h2>
-<p>The game does not ask you to sign in or create an account. We do not ask for your name, email address,
-contacts or any other personal information.</p>
+<p>Bu politika, Android oyunu Dört Sancak'ın hangi verileri neden işlediğini anlatır. Kısaca: ad, e-posta, telefon numarası, konum izni, kişiler ya da fotoğraflar istemeyiz. Yapay zekâya karşı oynamak için hesap gerekmez.</p>
 
-<h2>Information stored on your device</h2>
-<p>Your progress, settings and a short local log of game events (for example matches started and finished,
-ads watched) are saved only on your device. They are never sent to us. Uninstalling the game deletes them.</p>
+<h2>1. Telefonunda kalan veriler</h2>
+<p>İlerlemen (Akçe, Nişan, unvanlar, sancağın, sefer yıldızları), ayarların ve yalnızca telefonda tutulan bir olay günlüğü (maç başı/sonu, reklam izlendi gibi) uygulamanın kendi alanında saklanır. Olay günlüğü hiçbir yere gönderilmez.</p>
 
-<h2>Advertising (Google AdMob)</h2>
-<p>The game offers optional rewarded ads: you choose to watch an ad to receive an in-game reward. There are no
-ads during a match and none in your first matches. Ads are served by Google AdMob, which may collect and process:</p>
+<h2>2. Sunucuya giden veriler (Supabase)</h2>
+<p>Oyun ilk çevrimiçi işlemde telefonun için <strong>anonim bir hesap</strong> açar (Supabase anonim girişi). Bu hesapla şunlar sunucumuzda tutulur:</p>
 <ul>
-<li>device identifiers, such as the advertising ID;</li>
-<li>approximate location derived from your IP address;</li>
-<li>interactions with ads, and crash and diagnostic data from the ads SDK.</li>
+  <li>Anonim kullanıcı kimliği ve oluşturulma zamanı.</li>
+  <li><strong>Kayıt yedeği:</strong> ilerlemenin ve ayarlarının bir kopyası ile 12 karakterlik kurtarma kodu. Yeni telefona geçmek için kullanılır.</li>
+  <li><strong>Jeton bakiyesi ve jeton hareketleri</strong> (hoş geldin jetonu, oda açma, satın alma, iade).</li>
+  <li>Takma ad koyarsan: <strong>takma ad</strong>, sıralama puanı ve oynanan maç sayısı, oyun tarzı özeti (sık kullandığın ırk ve birlik türü) ve haftalık Diyar Savaşı zafer sayısı.</li>
+  <li>Canlı maçlarda: oda kodu, koltuk, seçilen ırk ve maç sonucu.</li>
 </ul>
-<p>Google uses this data to show ads, measure them, keep them safe from fraud and for analytics. Ads are limited
-to content suitable for a general audience. How Google uses this data is described at
-<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<p><strong>Diğer oyuncuların gördükleri:</strong> takma adın ve puanın sıralamada, takma adın ve oyun tarzın "hayalet rakip" olarak başka oyuncuların maçlarında, takma adın oda içinde görünür. Takma ad koymazsan sıralamada ve hayalet rakiplerde görünmezsin. Oyunda sohbet ya da mesajlaşma yoktur.</p>
 
-<h2>Your choices</h2>
-<p>In the European Economic Area, the United Kingdom and Switzerland the game asks for your consent before
-personalized ads are shown, and you can change your choice at any time from <em>Settings → Privacy options</em>
-in the game. On any Android device you can reset or delete your advertising ID or opt out of ad personalization
-in your device's Google settings. You can play the game fully without ever watching an ad.</p>
+<h2>3. Satın almalar (Google Play)</h2>
+<p>Canlı maç jetonları Google Play Faturalandırma ile satılır. Ödeme bilgilerini yalnızca Google işler; biz görmeyiz. Satın almanın geçerli olduğunu doğrulamak ve jetonları bir kez eklemek için Google Play'in verdiği satın alma kodu sunucumuza gelir ve Google Play Developer API ile kontrol edilir. İade edilen satın almaların jetonları bakiyeden düşülür.</p>
 
-<h2>No purchases</h2>
-<p>The game has no in-app purchases.</p>
+<h2>4. Çökme raporları (Firebase Crashlytics)</h2>
+<p>Oyun çöktüğünde Google Firebase Crashlytics'e bir rapor gider: hata kaydı, cihaz modeli, Android sürümü, oyun sürümü, son açılan sahnenin adı ve bir Firebase kurulum kimliği. Amaç hataları bulup düzeltmektir. Raporlar hesabına bağlı değildir ve yaklaşık 90 gün sonra silinir. Firebase Analytics oyunda <strong>kapalıdır</strong>; kullanım istatistiği toplanmaz.</p>
 
-<h2>Children</h2>
-<p>The game is not directed at children under 13 and we do not knowingly collect personal information from
-anyone, including children.</p>
+<h2>5. Reklamlar (Google AdMob)</h2>
+<p>Oyunda yalnızca senin dokunarak başlattığın <strong>ödüllü reklamlar</strong> vardır; maç içinde, geçiş reklamı ya da afiş reklam yoktur. Reklamları Google AdMob gösterir. AdMob reklam kimliğini, IP adresinden çıkarılan yaklaşık konumu, reklam etkileşimlerini ve cihaz bilgilerini reklam gösterme, ölçme ve sahtekârlığı önleme amacıyla toplar ve Google'ın kendi politikalarına göre işler. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre gibi onayın gerektiği yerlerde açılışta Google'ın onay formu çıkar; seçimini oyunda <em>Ayarlar &gt; Gizlilik seçenekleri</em> ile değiştirebilirsin. Reklam kimliğini Android ayarlarından sıfırlayabilir ya da silebilirsin. Reklam içeriği PG düzeyiyle sınırlıdır.</p>
+<p>Google'ın verileri nasıl kullandığı: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
 
-<h2>Changes</h2>
-<p>If this policy changes, the new version will be posted on this page with a new date.</p>
+<h2>6. Kimlerle paylaşılır</h2>
+<table>
+  <thead><tr><th>Alıcı</th><th>Ne</th><th>Neden</th></tr></thead>
+  <tbody>
+    <tr><td>Supabase (sunucu hizmeti)</td><td>Bölüm 2'deki veriler</td><td>Bizim adımıza barındırma</td></tr>
+    <tr><td>Google Firebase</td><td>Çökme raporları</td><td>Bizim adımıza hata tanısı</td></tr>
+    <tr><td>Google AdMob</td><td>Bölüm 5'teki reklam verileri</td><td>Reklam</td></tr>
+    <tr><td>Google Play</td><td>Satın alma doğrulaması</td><td>Ödeme</td></tr>
+    <tr><td>Diğer oyuncular</td><td>Takma ad, puan, oyun tarzı</td><td>Sıralama, hayalet rakip, canlı maç</td></tr>
+  </tbody>
+</table>
+<p>Verilerini satmayız. Bu hizmetlerin sunucuları Türkiye dışında olabilir. Tüm aktarımlar şifreli bağlantıyla (HTTPS) yapılır.</p>
 
-<h2>Contact</h2>
-<p>Questions or requests: <a href="mailto:cemozergungor@gmail.com">cemozergungor@gmail.com</a></p>
+<h2>7. Saklama ve silme</h2>
+<p>Sunucudaki verilerin hesabın durdukça saklanır. Oyunda <em>Ayarlar &gt; Verilerimi sil</em> ile hesabını ve sunucudaki tüm verilerini hemen silebilirsin; uygulamaya erişimin yoksa <a href="../hesap-silme/">hesap silme sayfasındaki</a> e-posta yolunu kullan. Tek istisna satın alma kayıtlarıdır: yasal muhasebe yükümlülükleri ve iade ihtilafları için hesabınla bağı koparılarak 10 yıl boyunca saklanır. Ayrıntılar hesap silme sayfasındadır.</p>
+
+<h2>8. Çocuklar</h2>
+<p>Dört Sancak 13 yaş ve üstü için tasarlanmıştır ve çocuklara yönelik değildir. 13 yaşından küçük bir çocuğun veri gönderdiğini düşünüyorsan bize yaz, sileriz.</p>
+
+<h2>9. Hakların ve iletişim</h2>
+<p>Verilerine erişmek, düzeltilmesini ya da silinmesini istemek veya bir sorunu bildirmek için cemozergungor@gmail.com adresine yaz. Hesap anonim olduğundan, talebin hangi hesapla ilgili olduğunu kayıt yedeği kodunla göstermen gerekir.</p>
+
+<h2>10. Değişiklikler</h2>
+<p>Bu politika değişirse bu sayfa güncellenir ve üstteki tarih değişir. Önemli değişiklikler oyunun sürüm notlarında da belirtilir.</p>
 
 <hr>
+</section>
 
-<h1>Dört Sancak – Gizlilik Politikası</h1>
-<p class="updated">Son güncelleme: 14 Aralık 2026</p>
+<section id="en" lang="en">
+<h1>Dört Sancak (Four Banners): Privacy policy</h1>
+<p class="muted">Developer: CFS Robotics · Contact: cemozergungor@gmail.com · Effective: 2026-12-15</p>
+<nav class="lang"><a href="#tr">Türkçe</a><a href="#en">English</a><a href="../hesap-silme/#en">Account and data deletion</a></nav>
 
-<p>Bu politika, CFS Robotics tarafından yayımlanan <strong>Dört Sancak</strong> mobil oyununun ("oyun") bilgileri
-nasıl işlediğini açıklar. Kısacası: sunucumuz yoktur ve kendimiz kişisel veri toplamayız. Oyun, Google AdMob
-üzerinden isteğe bağlı ödüllü reklamlar gösterir; Google bu reklamları sunmak için bazı cihaz verilerini toplar.</p>
+<p>This policy explains what data the Android game Dört Sancak handles and why. In short: we do not ask for your name, email, phone number, location permission, contacts or photos. Playing against the computer needs no account.</p>
 
-<h2>Hesap yok</h2>
-<p>Oyun giriş yapmanızı ya da hesap oluşturmanızı istemez. Adınızı, e-posta adresinizi, rehberinizi veya başka
-bir kişisel bilginizi istemeyiz.</p>
+<h2>1. Data that stays on your phone</h2>
+<p>Your progress (Akçe, Renown, titles, your banner, campaign stars), your settings and an event log kept only on the phone (match start/end, ad watched and the like) are stored in the app's own storage. The event log is never sent anywhere.</p>
 
-<h2>Cihazınızda saklanan bilgiler</h2>
-<p>İlerlemeniz, ayarlarınız ve oyun olaylarının kısa bir yerel kaydı (ör. başlayan ve biten maçlar, izlenen
-reklamlar) yalnızca cihazınızda saklanır, bize gönderilmez. Oyunu kaldırdığınızda silinir.</p>
-
-<h2>Reklam (Google AdMob)</h2>
-<p>Oyun isteğe bağlı ödüllü reklamlar sunar: bir oyun içi ödül almak için reklam izlemeyi siz seçersiniz. Maç
-sırasında ve ilk maçlarınızda reklam yoktur. Reklamları Google AdMob sunar ve şunları toplayıp işleyebilir:</p>
+<h2>2. Data sent to our server (Supabase)</h2>
+<p>The first time the game goes online it opens an <strong>anonymous account</strong> for your phone (Supabase anonymous sign-in). With this account our server keeps:</p>
 <ul>
-<li>reklam kimliği gibi cihaz kimlikleri;</li>
-<li>IP adresinden çıkarılan yaklaşık konum;</li>
-<li>reklamlarla etkileşimler ve reklam SDK'sının kilitlenme ve teşhis verileri.</li>
+  <li>The anonymous user ID and when it was created.</li>
+  <li><strong>Progress backup:</strong> a copy of your progress and settings with a 12-character recovery code, used to move to a new phone.</li>
+  <li><strong>Token balance and token history</strong> (welcome token, opening rooms, purchases, refunds).</li>
+  <li>If you set a nickname: the <strong>nickname</strong>, rating and number of games, a play-style summary (the race and troop type you use most) and your weekly Realm War win count.</li>
+  <li>In live matches: room code, seat, chosen race and the match result.</li>
 </ul>
-<p>Google bu verileri reklam göstermek, ölçmek, dolandırıcılığa karşı korumak ve analiz için kullanır. Reklamlar
-genel izleyiciye uygun içerikle sınırlıdır. Google'ın bu verileri nasıl kullandığı
-<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>
-adresinde anlatılır.</p>
+<p><strong>What other players see:</strong> your nickname and rating on the ranking, your nickname and play style as a "ghost rival" in other players' matches, and your nickname inside a room. Without a nickname you do not appear on the ranking or as a ghost. The game has no chat or messaging.</p>
 
-<h2>Seçimleriniz</h2>
-<p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de oyun, kişiselleştirilmiş reklam göstermeden önce onayınızı
-ister; seçiminizi istediğiniz zaman oyundaki <em>Ayarlar → Gizlilik seçenekleri</em> bölümünden değiştirebilirsiniz.
-Her Android cihazda reklam kimliğinizi cihazınızın Google ayarlarından sıfırlayabilir, silebilir veya reklam
-kişiselleştirmeyi kapatabilirsiniz. Oyunu hiç reklam izlemeden tamamen oynayabilirsiniz.</p>
+<h2>3. Purchases (Google Play)</h2>
+<p>Live-match tokens are sold through Google Play Billing. Only Google handles your payment details; we never see them. To check that a purchase is valid and to add its tokens exactly once, the purchase token Google Play gives is sent to our server and checked with the Google Play Developer API. Tokens from refunded purchases are taken back from the balance.</p>
 
-<h2>Satın alma yok</h2>
-<p>Oyunda uygulama içi satın alma yoktur.</p>
+<h2>4. Crash reports (Firebase Crashlytics)</h2>
+<p>When the game crashes, a report goes to Google Firebase Crashlytics: the error log, device model, Android version, game version, the name of the last scene opened and a Firebase installation ID. The purpose is to find and fix bugs. Reports are not linked to your account and are deleted after about 90 days. Firebase Analytics is <strong>turned off</strong> in the game; no usage statistics are collected.</p>
 
-<h2>Çocuklar</h2>
-<p>Oyun 13 yaşından küçük çocuklara yönelik değildir ve çocuklar dahil kimseden bilerek kişisel bilgi toplamayız.</p>
+<h2>5. Ads (Google AdMob)</h2>
+<p>The game has only <strong>rewarded ads</strong> that you start with a tap; there are no ads during matches, no interstitials and no banners. Ads are served by Google AdMob. AdMob collects the advertising ID, approximate location derived from the IP address, ad interactions and device information to show and measure ads and prevent fraud, and handles them under Google's own policies. Where consent is required, such as the European Economic Area, the United Kingdom and Switzerland, Google's consent form appears at launch; you can change your choice in the game under <em>Settings &gt; Privacy options</em>. You can reset or delete your advertising ID in Android settings. Ad content is limited to the PG level.</p>
+<p>How Google uses data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
 
-<h2>Değişiklikler</h2>
-<p>Bu politika değişirse yeni sürüm yeni tarihle bu sayfada yayımlanır.</p>
+<h2>6. Who receives data</h2>
+<table>
+  <thead><tr><th>Recipient</th><th>What</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>Supabase (server service)</td><td>The data in section 2</td><td>Hosting on our behalf</td></tr>
+    <tr><td>Google Firebase</td><td>Crash reports</td><td>Error diagnosis on our behalf</td></tr>
+    <tr><td>Google AdMob</td><td>The ad data in section 5</td><td>Advertising</td></tr>
+    <tr><td>Google Play</td><td>Purchase verification</td><td>Payments</td></tr>
+    <tr><td>Other players</td><td>Nickname, rating, play style</td><td>Ranking, ghost rivals, live matches</td></tr>
+  </tbody>
+</table>
+<p>We do not sell your data. The servers of these services may be outside your country. All transfers use encrypted connections (HTTPS).</p>
 
-<h2>İletişim</h2>
-<p>Soru ve talepler: <a href="mailto:cemozergungor@gmail.com">cemozergungor@gmail.com</a></p>
+<h2>7. Retention and deletion</h2>
+<p>Server data is kept while your account exists. In the game, <em>Settings &gt; Delete my data</em> deletes your account and all its server data at once; if you cannot open the app, use the email route on the <a href="../hesap-silme/#en">account deletion page</a>. The only exception is purchase records: for legal bookkeeping duties and refund disputes they are kept for 10 years, cut off from your account. Details are on the account deletion page.</p>
+
+<h2>8. Children</h2>
+<p>Dört Sancak is made for ages 13 and up and is not directed at children. If you believe a child under 13 has sent us data, write to us and we will delete it.</p>
+
+<h2>9. Your rights and contact</h2>
+<p>To access your data, ask for it to be corrected or deleted, or report a problem, write to cemozergungor@gmail.com. Because the account is anonymous, you need your backup code to show which account the request is about.</p>
+
+<h2>10. Changes</h2>
+<p>If this policy changes, this page is updated and the date above changes. Important changes are also noted in the game's release notes.</p>
+</section>
+
 </main>
 </body>
 </html>
