@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffddbc">
+<meta property="og:title" content="Harbor Sort">
+<meta property="og:image" content="https://cemozergungor-maker.github.io/harbor-sort/challenge/icon.png">
+<link rel="icon" href="icon.png">
+<title>Harbor Sort</title>
+<style>
+@font-face{font-family:Fredoka;src:url(FredokaTR-SemiBold.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#fff8eb;color:#193f4a;font:16px/1.5 system-ui,sans-serif}
+header{margin:auto;max-width:760px;display:flex;align-items:center;justify-content:space-between;padding:16px}
+.brand{display:flex;align-items:center;gap:10px;font:24px Fredoka,sans-serif}
+img{border-radius:11px}
+select{max-width:46%;font:inherit;color:inherit;border:1px solid #9dafa9;border-radius:10px;background:#fffdf6;padding:9px}
+main{max-width:530px;margin:auto;text-align:center;padding:0 16px 32px}
+.harbor{background:linear-gradient(#ffead5,#ffcca6);border-radius:26px;overflow:hidden}
+h1{font:clamp(26px,6vw,36px)/1.12 Fredoka,sans-serif;padding:24px 14px 0;margin:0;text-wrap:balance}
+svg{display:block;width:100%;max-height:190px}
+.score{display:flex;background:#174958;color:#fff9ef;font:20px Fredoka,sans-serif;padding:18px 4px}
+.score div{width:50%;overflow-wrap:anywhere}
+.score div+div{border-left:1px solid #80b7b5}
+strong{display:block;font:48px/1 Fredoka,sans-serif;color:#ffda82;margin-top:5px}
+p{margin:16px auto;text-wrap:pretty}
+a,button{display:block;font:20px/1.25 Fredoka,sans-serif;text-decoration:none;border-radius:16px;border:0;cursor:pointer;padding:14px;width:100%}
+#open{color:white;background:#08685e;box-shadow:0 4px #054e4c}
+#play{color:#15505b;text-decoration:underline;text-underline-offset:4px;margin-top:6px}
+button{background:#ffead5;color:#653119;display:flex;align-items:center;justify-content:space-around;gap:8px;flex-wrap:wrap}
+code{font:bold 20px monospace;user-select:all;letter-spacing:.03em}
+button span{font:600 15px system-ui,sans-serif}
+:focus-visible{outline:3px solid #164fa2;outline-offset:3px}
+[hidden]{display:none}
+@media(max-width:380px){header{padding:12px}.brand{font-size:20px}select{font-size:14px}svg{max-height:126px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="icon.png" alt="" width="40" height="40">Harbor Sort</div>
+  <select id="language" aria-label="Language">
+    <option value="en">English</option><option value="tr">Türkçe</option>
+    <option value="es">Español</option><option value="pt">Português</option>
+    <option value="fr">Français</option><option value="de">Deutsch</option>
+    <option value="id">Bahasa Indonesia</option>
+  </select>
+</header>
+<main>
+  <div class="harbor">
+    <h1 id="title">Harbor Sort</h1>
+    <svg viewBox="0 0 500 190" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <circle cx="120" cy="84" r="51" fill="#fff6bc"/>
+      <path fill="#eda386" d="M0 113Q54 65 120 115T270 108T500 95V170H0Z"/>
+      <path fill="#9fb7a2" d="M0 113Q76 108 125 129T317 123T500 105V158H0Z"/>
+      <path fill="#499ca3" d="M0 139H500V190H0Z"/>
+      <g stroke="#214e59" stroke-width="4" fill="none" stroke-linecap="round">
+        <path d="M173 49q8-4 15 4q4-8 13-7M130 34q8-4 15 4q4-8 13-7"/>
+        <path d="M449 142V19H263V0M425 142V19M277 19V53M325 19V53M401 19L449 75M425 74L450 110"/>
+      </g>
+      <path stroke="#e5a53b" fill="none" stroke-width="13" d="M450 140V18H251M423 140V18"/>
+      <rect x="262" y="49" width="78" height="32" rx="4" fill="#e76543"/>
+      <circle cx="301" cy="65" r="9" fill="#fff9eb"/>
+      <path fill="#fff9eb" d="M159 132V76H217V132Z"/>
+      <path stroke="#1d5263" stroke-width="10" stroke-dasharray="10 5" d="M171 89H211"/>
+      <path stroke="#e76543" stroke-width="7" d="M152 75H223"/>
+      <rect x="237" y="92" width="78" height="32" rx="4" fill="#ffce56"/>
+      <rect x="320" y="92" width="78" height="32" rx="4" fill="#35836d"/>
+      <path fill="#fff9eb" d="M276 97l11 19h-22ZM350 99h18v18h-18Z"/>
+      <path fill="#174958" d="M128 115h86l14 11h139l10-11h36l-31 42H151Z"/>
+      <path stroke="#ec7854" stroke-width="8" d="M152 155H380"/>
+      <path stroke="#a5e1d4" stroke-width="5" stroke-linecap="round" d="M52 154H142M88 167H199M239 176H316M367 165H441"/>
+    </svg>
+    <div class="score" id="score" hidden>
+      <div><span id="levelLabel"></span><strong id="level"></strong></div>
+      <div><span id="movesLabel"></span><strong id="moves"></strong></div>
+    </div>
+  </div>
+  <p id="note"></p>
+  <a id="open" hidden></a>
+  <a id="play" href="https://play.google.com/store/apps/details?id=com.cfsrobotics.harborsort&amp;utm_source=friend&amp;utm_campaign=challenge&amp;referrer=utm_source%3Dfriend%26utm_campaign%3Dchallenge">Google Play</a>
+  <button id="copy" type="button" hidden><code id="code"></code><span id="copyLabel" aria-live="polite"></span></button>
+  <noscript>Enable JavaScript to view this challenge.</noscript>
+</main>
+<script src="limits.js"></script>
+<script src="challenge.js"></script>
+</body>
+</html>

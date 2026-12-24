@@ -1,0 +1,12 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.cfsrobotics.harborsort",
+    "sha256_cert_fingerprints": [
+      "D1:DC:B4:F6:B5:1A:8B:24:2E:43:1D:5B:61:FA:54:18:C8:5E:51:01:5E:3F:57:7E:DB:CA:FA:D3:DF:C2:CB:C7",
+      "F4:99:95:7F:35:CE:41:6C:34:66:DF:83:75:32:C1:6A:08:E0:57:C0:B7:62:87:49:2C:99:CE:D8:F5:EE:EB:EB",
+      "EB:96:42:62:2A:81:4A:A1:62:0E:B5:46:49:DB:57:2B:9A:88:DA:5B:E0:97:0A:5B:06:14:46:AE:68:B1:55:20"
+    ]
+  }
+}]
