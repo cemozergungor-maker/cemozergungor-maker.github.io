@@ -42,9 +42,35 @@ Some pilot builds also keep local group assignments, ad wait timers, ad and rewa
 returns and background transitions, cosmetic previews, purchases with coins, balance and building
 milestones, weekly best scores, and counts of challenge previews, share sheet launches, valid openings,
 completions and rematches. These counters do not record invitation codes or recipients.
-These statistics are kept separately from game progress. The game does not send them to us, advertising
-services or Play Games cloud saves.</p>
+The device can also store a banner group, request and impression counts, estimated ad revenue by currency,
+return visits and whether an ad-free purchase was made. These local statistics files are separate from game
+progress and are not uploaded to us, to advertisers or to Play Games. With permission, the game reports
+selected events separately as described below.</p>
+
 <p>Collected captain stamps, purchased cosmetics and the selected harbor goal are part of game progress.</p>
+<h2>Optional analytics, crash reports and experiments</h2>
+<p>Starting with version 0.6.8, you can opt in under <strong>Settings → Data sharing</strong>.
+This choice starts off and applies to this installation. You can play without opting in.
+Your advertising choices and Play Games settings are separate.</p>
+<p>If you opt in, Harbor Sort uses the following Google Firebase services.</p>
+<ul>
+  <li>Google Analytics measures sessions, return visits, levels started, won or left, coins earned and spent,
+  ad activity, purchases and experiment groups. It may process app instance and device identifiers, device and
+  app details, purchase events and approximate location inferred from an IP address. We link Analytics with AdMob
+  to compare ad revenue and engagement. This link lets these services exchange analytics and ad revenue data.
+  Our custom game events use a fixed event name, level and numeric value. They contain no purchase tokens,
+  invitation links, player names or game saves.</li>
+  <li>Crashlytics helps us diagnose crashes and app freezes. Reports may include stack traces, error details,
+  device and app state, session and installation identifiers, recent activity and active configuration details.</li>
+  <li>Remote Config and A/B Testing use installation identifiers, app and device information and group assignments
+  to provide and compare settings such as ad intervals, banner placement and level bonuses.</li>
+</ul>
+<p>Turn off sharing in the same menu to stop optional event reporting and restore default game settings.
+The game requests a reset of local Analytics and configuration data, deletion of unsent crash reports and
+deletion of the Firebase installation ID. A crash handler can still write local data until the app restarts.
+Turning sharing off cannot recall requests already sent or erase earlier reports. For details, see
+<a href="https://firebase.google.com/support/privacy">Firebase privacy and retention information</a>.
+For questions or deletion requests, contact us below.</p>
 
 <h2>Advertising (Google AdMob)</h2>
 <p>Harbor Sort uses Google's User Messaging Platform to check which privacy choices apply.
@@ -96,6 +122,7 @@ Google processes and retains information under its
   <tr><th>Data</th><th>Where it goes</th><th>Purpose</th></tr>
   <tr><td>Game progress, settings and achievements</td><td>Your device and Google Play Games when signed in</td><td>Saving, restoring and tracking achievements</td></tr>
   <tr><td>Local play statistics</td><td>Stored separately on your device</td><td>Showing your milestones in Settings</td></tr>
+  <tr><td>Optional gameplay and purchase events, diagnostics, approximate location, identifiers and experiment groups</td><td>Google Firebase and Analytics, with AdMob linked for ad measurement</td><td>Measuring engagement and revenue, fixing crashes and comparing settings</td></tr>
   <tr><td>Identifiers, IP / approximate location, device data, diagnostics and interactions</td><td>Google AdMob</td><td>Showing and measuring ads, fraud prevention</td></tr>
   <tr><td>Purchase records and tokens</td><td>Your device, Google Play and signed-in Play Games saves</td><td>Delivery, restoration and duplicate prevention</td></tr>
   <tr><td>Challenge invitations</td><td>Clipboard or app you choose</td><td>Sharing a challenge</td></tr>
